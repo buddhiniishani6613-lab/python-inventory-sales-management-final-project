@@ -1,0 +1,19 @@
+{
+    "products": [
+        {
+            "id": "P1",
+            "name": "Laptop",
+            "price": 100000.0,
+            "quantity": 19
+        }
+    ],
+    "sales": [
+        {
+            "product_id": "P1",
+            "product_name": "Laptop",
+            "quantity": 1,
+            "unit_price": 100000.0,
+            "total": 100000.0
+        }
+    ]
+}
